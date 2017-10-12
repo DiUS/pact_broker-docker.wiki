@@ -1,5 +1,7 @@
 ## Problems sending data to or getting data from the Pact Broker
 
+Work out how you can run your Pact Broker client (eg. maven plugin, pact-broker CLI) in debug mode to make sure you're seeing all the possible errors.
+
 Start the docker container in debug mode by setting the `PACT_BROKER_LOG_LEVEL` to `DEBUG`.
 Get name of broker container by running `docker ps`
 Run `docker logs -f CONTAINER_NAME`
