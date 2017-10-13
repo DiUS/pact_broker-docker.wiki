@@ -19,3 +19,6 @@ You'll see something like this:
 
 That first number after `HTTP/1.1` is the response code. If it is 400, you have a validation error. If it is 401, you have incorrect credentials.
 
+## Hacking the code and restarting the phusion app server
+
+If you want to do some serious hacking or debugging, you can modify the ruby source code. The main configuration code can be found in `/home/app/pact_broker/config.ru` and the ruby files in the same folder. Once you've saved your changes, restart the passenger server using `passenger-config restart-app --name /home/app/pact_broker/public`. Note that these changes will be lost the next time you restart the docker container.
