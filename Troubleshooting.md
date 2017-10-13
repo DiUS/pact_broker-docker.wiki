@@ -1,4 +1,4 @@
-## Problems sending data to or getting data from the Pact Broker
+## How to check the logs
 
 Work out how you can run your Pact Broker client (eg. maven plugin, pact-broker CLI) in debug mode to make sure you're seeing all the possible errors.
 
