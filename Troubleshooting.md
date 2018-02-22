@@ -1,8 +1,8 @@
 ## How to check the logs
 
-Work out how you can run your Pact Broker client (eg. maven plugin, pact-broker CLI) in debug mode to make sure you're seeing all the possible errors.
+If you are using a Pact Broker client (eg. maven plugin, pact-broker CLI) work out how you can run it in debug mode to make sure you're seeing all the possible errors.
 
-Start the docker container in debug mode by setting the `PACT_BROKER_LOG_LEVEL` to `DEBUG`.
+Start the docker container in debug mode by setting the environment variable `PACT_BROKER_LOG_LEVEL` to `DEBUG`.
 Get name of broker container by running `docker ps`
 Run `docker logs -f CONTAINER_NAME`
 Do the thing that causes the problem (eg. verification)
